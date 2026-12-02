@@ -1,0 +1,18 @@
+- event: fridgemate
+  image: docs/fridgemate-first-place.webp
+  document: /docs/fridgemate-first-place.pdf
+  title: "FridgeMate · First place"
+  alt: "EIT Food Challenge Labs Hungary first-place certificate for Simone Mattioli and FridgeMate, Budapest, 14 November 2026."
+- event: fridgemate
+  image: docs/fridgemate-completion.webp
+  document: /docs/fridgemate-completion.pdf
+  title: "EIT Food Challenge Labs · Certificate of successful completion"
+  alt: "EIT Food certificate of successful completion awarded to Simone Mattioli in Budapest on 14 November 2026."
+- event: blupest
+  image: docs/click-blue-second-prize.webp
+  title: "Click Blue pitching session · Second prize"
+  alt: "EIT Water certificate awarding Simone Mattioli second prize as a member of team BluPest, Vienna, 24 November 2026."
+- event: blupest
+  image: docs/click-blue-participation.webp
+  title: "Click Blue · Certificate of participation"
+  alt: "EIT Water certificate recognizing Simone Mattioli’s participation in the Click Blue workshop, Vienna, 24 November 2026."

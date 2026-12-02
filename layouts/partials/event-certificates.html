@@ -1,0 +1,24 @@
+{{- $certificates := site.Data.event_certificates -}}
+{{- with .event -}}
+  {{- $certificates = where $certificates "event" . -}}
+{{- end -}}
+{{- with .limit -}}
+  {{- $certificates = first . $certificates -}}
+{{- end -}}
+{{- range $certificates -}}
+  {{- $image := resources.Get .image -}}
+  {{- $small := $image.Resize "480x webp q92" -}}
+  {{- $medium := $image.Resize "800x webp q92" -}}
+  {{- $large := $image -}}
+  {{- if gt $image.Width 1200 }}{{ $large = $image.Resize "1200x webp q92" }}{{ end }}
+  <figure class="ds-event-certificate">
+    <a href="{{ with .document }}{{ . | relURL }}{{ else }}{{ $image.RelPermalink }}{{ end }}">
+      <img src="{{ $small.RelPermalink }}"
+           srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $medium.RelPermalink }} {{ $medium.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w"
+           sizes="(max-width: 600px) 90vw, 480px"
+           width="{{ $image.Width }}" height="{{ $image.Height }}"
+           loading="lazy" decoding="async" alt="{{ .alt }}">
+    </a>
+    <figcaption>{{ .title }}</figcaption>
+  </figure>
+{{- end -}}

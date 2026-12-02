@@ -11,3 +11,9 @@ draft: false
 ---
 
 After two days at the EIT Click Blue workshop in Budapest, we went to TU Wien to pitch our idea, BluPest, and won second place. I’m still writing the full story of how we came up with BluPest and what it was like to pitch it in Vienna.
+
+We wanted to bring people back to the Danube, starting with the platform in front of the Budapest University of Technology and Economics. We asked people around Budapest what they thought of the idea. [Watch our interviews](https://www.youtube.com/watch?v=rdkYtk_jClc) or [see the riverbank we pitched](https://simo-hue.github.io/Click-Blue-Budapest/).
+
+[My LinkedIn post from the Vienna pitch](https://www.linkedin.com/feed/update/urn:li:activity:7532757446159724544/)
+
+{{< event-certificates "blupest" >}}

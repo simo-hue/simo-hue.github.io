@@ -47,10 +47,20 @@ awards:
   - year: 2026
     title: "First place · EIT Food Challenge Labs Hungary"
     description: "Our team won in Budapest with FridgeMate, a clip-on camera prototype designed to help households keep track of food in their fridge and waste less."
+    certificate_event: fridgemate
     links:
       - { label: "FridgeMate landing page", url: "https://simo-hue.github.io/EIT-Food-Challenge-Hackathon-2026/" }
       - { label: "Pitch deck", url: "https://canva.link/lr0zkipg547op9a" }
       - { label: "FridgeMate on GitHub", url: "https://github.com/simo-hue/EIT-Food-Challenge-Hackathon-2026" }
+      - { label: "My FridgeMate LinkedIn post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7528020888085229568/" }
+  - year: 2026
+    title: "Second prize · EIT Water Click Blue"
+    description: "After two workshop days in Budapest, we pitched BluPest at TU Wien on 24 November. Our plan to reopen a stretch of the Danube riverbank for swimming, watersports and school workshops took second prize."
+    certificate_event: blupest
+    links:
+      - { label: "Pitching BluPest in Vienna", url: "/blog/experiences/blupest/" }
+      - { label: "Explore the BluPest proposal", url: "https://simo-hue.github.io/Click-Blue-Budapest/" }
+      - { label: "My Vienna LinkedIn post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7532757446159724544/" }
   - year: 2026
     title: "SPECTRO Scholarship of Excellence"
     description: "A full tuition waiver and monthly living allowance support my 28DIGITAL double-degree master’s in Autonomous Systems and Intelligent Robots. I’m spending my first year at ELTE in Budapest and my second at KTH in Stockholm."

@@ -112,6 +112,7 @@
           <div class="ds-award-links">
             {{ range .links }}<a class="ds-accent underline" href="{{ .url | relURL }}">{{ .label }}</a>{{ end }}
           </div>
+          {{ with .certificate_event }}{{ partial "event-certificates.html" (dict "event" . "limit" 1) }}{{ end }}
         </div>
       </li>
       {{ end }}
